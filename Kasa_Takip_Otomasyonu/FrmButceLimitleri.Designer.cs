@@ -299,6 +299,7 @@
             this.btnBankProcessForm.TabIndex = 4;
             this.btnBankProcessForm.Text = "Kasa Hareketleri";
             this.btnBankProcessForm.UseVisualStyleBackColor = false;
+            this.btnBankProcessForm.Click += new System.EventHandler(this.btnBankProcessForm_Click);
             // 
             // btnBillForm
             // 
@@ -313,6 +314,7 @@
             this.btnBillForm.TabIndex = 3;
             this.btnBillForm.Text = "Gelir - Gider";
             this.btnBillForm.UseVisualStyleBackColor = false;
+            this.btnBillForm.Click += new System.EventHandler(this.btnBillForm_Click);
             // 
             // btnCategoriesForm
             // 

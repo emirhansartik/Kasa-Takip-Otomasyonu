@@ -231,5 +231,21 @@ namespace Kasa_Takip_Otomasyonu
         private void button4_Click(object sender, EventArgs e) { }
         private void btnBankProcessesForm_Click(object sender, EventArgs e) { }
         private void btnSettings_Click(object sender, EventArgs e) { }
+
+        private void btnBillForm_Click(object sender, EventArgs e)
+        {
+            FrmGelirGider frm = new FrmGelirGider();
+            frm.FormClosed += (s, args) => Application.Exit();
+            frm.Show();
+            this.Hide();
+        }
+
+        private void btnBankProcessForm_Click(object sender, EventArgs e)
+        {
+            FrmKasaHareketleri frm = new FrmKasaHareketleri();
+            frm.FormClosed += (s, args) => Application.Exit();
+            frm.Show();
+            this.Hide();
+        }
     }
 }
